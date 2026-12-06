@@ -1,0 +1,4 @@
+﻿# 项目级 Codex 保守配置起点。
+# 具体支持项以本机 Codex 版本和界面提示为准。
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
